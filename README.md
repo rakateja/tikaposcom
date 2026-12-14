@@ -29,20 +29,23 @@ assets/             logo.png, og-image.png (1200x630), icon-512.png, apple-touch
 Bahasa Indonesia stays at `/`. English goes under `/en/`:
 
 1. Create `en/index.html` (translated copy) with `lang="en"`, `og:locale` = `en_US`,
-   canonical `https://tikapos.id/en/`, and asset paths prefixed with `../` (or `/`).
+   canonical `https://tikapos.com/en/`, and asset paths prefixed with `../` (or `/`).
 2. In **both** pages, add the full set of alternates:
    ```html
-   <link rel="alternate" hreflang="id" href="https://tikapos.id/">
-   <link rel="alternate" hreflang="en" href="https://tikapos.id/en/">
-   <link rel="alternate" hreflang="x-default" href="https://tikapos.id/">
+   <link rel="alternate" hreflang="id" href="https://tikapos.com/">
+   <link rel="alternate" hreflang="en" href="https://tikapos.com/en/">
+   <link rel="alternate" hreflang="x-default" href="https://tikapos.com/">
    ```
 3. Turn the disabled `EN` in the navbar `.lang-switch` into a link to `/en/`
    (and on the English page, make `ID` link back to `/`).
 4. In `sitemap.xml`, add the `en` alternate to the existing entry and a new `<url>`
    entry for `/en/` with the same three alternates.
 
+## Analytics
+
+GA4 lives in `assets/analytics.js` (ID `G-06S9SQDR2D`), loaded by every page. It only sends data on
+`tikapos.com`. Add `<script src="/assets/analytics.js" defer></script>` to the `<head>` of new pages.
+
 ## TODO before launch
 
-- Confirm the domain (`tikapos.id` is used throughout: canonical, OG, sitemap, robots).
-- Add the GA4 tag in `<head>` (placeholder comment in `index.html`).
 - Confirm contact email.

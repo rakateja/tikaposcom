@@ -1,26 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
-    <!-- When /en/ ships: add <xhtml:link rel="alternate" hreflang="en" href="https://tikapos.id/en/"/>
-         here, and add a matching <url> entry for https://tikapos.id/en/ with the same alternates. -->
+    <!-- When /en/ ships: add <xhtml:link rel="alternate" hreflang="en" href="https://tikapos.com/en/"/>
+         here, and add a matching <url> entry for https://tikapos.com/en/ with the same alternates. -->
     <url>
-        <loc>https://tikapos.id/</loc>
-        <xhtml:link rel="alternate" hreflang="id" href="https://tikapos.id/"/>
-        <xhtml:link rel="alternate" hreflang="x-default" href="https://tikapos.id/"/>
+        <loc>https://tikapos.com/</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://tikapos.com/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://tikapos.com/"/>
         <lastmod>2026-10-06</lastmod>
         <priority>1.0</priority>
     </url>
     <url>
-        <loc>https://tikapos.id/privacy.html</loc>
-        <xhtml:link rel="alternate" hreflang="id" href="https://tikapos.id/privacy.html"/>
-        <xhtml:link rel="alternate" hreflang="x-default" href="https://tikapos.id/privacy.html"/>
+        <loc>https://tikapos.com/privacy.html</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://tikapos.com/privacy.html"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://tikapos.com/privacy.html"/>
         <lastmod>2026-10-13</lastmod>
         <priority>0.3</priority>
     </url>
     <url>
-        <loc>https://tikapos.id/hapus-akun.html</loc>
-        <xhtml:link rel="alternate" hreflang="id" href="https://tikapos.id/hapus-akun.html"/>
-        <xhtml:link rel="alternate" hreflang="x-default" href="https://tikapos.id/hapus-akun.html"/>
+        <loc>https://tikapos.com/hapus-akun.html</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://tikapos.com/hapus-akun.html"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://tikapos.com/hapus-akun.html"/>
         <lastmod>2026-10-13</lastmod>
         <priority>0.3</priority>
     </url>
